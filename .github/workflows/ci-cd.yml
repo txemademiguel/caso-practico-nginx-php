@@ -9,7 +9,7 @@ on:
 jobs:
   lint-and-test:
     name: 1. Validacion de Sintaxis PHP
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
 
     steps:
       - name: Descargar codigo
